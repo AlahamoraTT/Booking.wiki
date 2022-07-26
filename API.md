@@ -1,1 +1,1 @@
-[https://github.com/AlahamoraTT/Booking/blob/main/index.html](API)
+[https://alahamoratt.github.io/Booking/](API)
